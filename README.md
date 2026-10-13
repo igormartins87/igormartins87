@@ -40,8 +40,8 @@ Construo soluções com código limpo e organizado. Trabalho principalmente com
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=igormartins87&show_icons=true&theme=tokyonight" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=igormartins87&layout=compact&theme=tokyonight" width="48%" />
 </p>
 
 ---
