@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou Igor Martins 👋</h1>
 
-<h3 align="center">Desenvolvedor Python & TypeScript | Freelancer</h3>
+<h3 align="center">Desenvolvedor Python & TypeScript </h3>
 
 <p align="center">
 Construo soluções com código limpo e organizado. Trabalho principalmente com 
