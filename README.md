@@ -7,9 +7,6 @@ Construo soluções com código limpo e organizado. Trabalho principalmente com
 <b>Python</b> (backend, scripts, automações) e <b>TypeScript/React</b> (interfaces modernas).
 </p>
 
-<p align="center">
-🟢 <b>Disponível para projetos freelance</b> | 📍 [Rio de Janeiro/ Remoto]
-</p>
 
 ---
 
